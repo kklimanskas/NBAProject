@@ -20,13 +20,13 @@ A full-stack NBA data application. This repository contains the backend (NestJS)
 
 **Backend Project Structure**
 
-- **Controllers:** [src/player/player.controller.ts](src/player/player.controller.ts)
-- **Services:** [src/player/player.service.ts](src/player/player.service.ts)
-- **Modules:** [src/player/player.module.ts](src/player/player.module.ts)
-- **Schemas:** [src/schemas/player.schema.ts](src/schemas/player.schema.ts), [src/schemas/team.schema.ts](src/schemas/team.schema.ts)
-- **DTOs:** [src/dto/player.dto.ts](src/dto/player.dto.ts), [src/dto/pagination.dto.ts](src/dto/pagination.dto.ts)
-- **Cron jobs:** [src/cronjobs/player.job.ts](src/cronjobs/player.job.ts)
-- **Tests:** [test/](test/) contains e2e and unit test configuration and specs
+- **Controllers:** [backend/src/player/player.controller.ts](backend/src/player/player.controller.ts)
+- **Services:** [backend/src/player/player.service.ts](backend/src/player/player.service.ts)
+- **Modules:** [backend/src/player/player.module.ts](backend/src/player/player.module.ts)
+- **Schemas:** [backend/src/schemas/player.schema.ts](backend/src/schemas/player.schema.ts), [backend/src/schemas/team.schema.ts](backend/src/schemas/team.schema.ts)
+- **DTOs:** [backend/src/dto/player.dto.ts](backend/src/dto/player.dto.ts), [backend/src/dto/pagination.dto.ts](backend/src/dto/pagination.dto.ts)
+- **Cron jobs:** [backend/src/cronjobs/player.job.ts](backend/src/cronjobs/player.job.ts)
+- **Tests:** [backend/test/](backend/test/) contains e2e and unit test configuration and specs
 
 **API Endpoints (server)**
 - `GET /player/get` - List players with pagination and filters
